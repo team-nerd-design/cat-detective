@@ -1,0 +1,26 @@
+{
+ "name": "고양이 탐정",
+ "short_name": "고양이 탐정",
+ "description": "한국 동네 골목에서 실루엣과 무늬로 고양이를 찾는 힐링 숨은 고양이 찾기 게임",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#ffe4ec",
+ "theme_color": "#ff8fae",
+ "lang": "ko",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
